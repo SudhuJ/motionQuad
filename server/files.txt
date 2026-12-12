@@ -1,0 +1,13 @@
+pyproject.toml
+uv.lock
+README.md
+server/
+cagefit/
+aaq/
+lib/
+datasets/consensus/
+datasets/smpl_base/results_50002.npz
+datasets/smpl_quad/
+datasets/smplx/SMPLX_NEUTRAL_2020.npz
+datasets/smpl/SMPL_python_v.1.0.0.zip
+datasets/artist_singularities/

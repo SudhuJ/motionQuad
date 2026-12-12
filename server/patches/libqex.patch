@@ -1,0 +1,24 @@
+diff -ru a/CMakeLists.txt b/CMakeLists.txt
+--- a/CMakeLists.txt	2026-12-12 17:51:46.747696729 +0530
++++ b/CMakeLists.txt	2026-12-12 17:51:46.756338601 +0530
+@@ -18,7 +18,7 @@
+ # along with QEx.  If not, see <http://www.gnu.org/licenses/>.
+ #   
+ 
+-cmake_minimum_required (VERSION 2.6)
++cmake_minimum_required (VERSION 3.5)
+ 
+ # Only set project name if not build from within another project.
+ if("${PROJECT_NAME}" STREQUAL "")
+diff -ru a/demo/cmdline_tool/CMakeLists.txt b/demo/cmdline_tool/CMakeLists.txt
+--- a/demo/cmdline_tool/CMakeLists.txt	2026-12-12 17:51:46.752247063 +0530
++++ b/demo/cmdline_tool/CMakeLists.txt	2026-12-12 17:51:46.760532879 +0530
+@@ -50,7 +50,7 @@
+   set_target_properties(cmdline_tool
+       PROPERTIES
+       INCLUDE_DIRECTORIES "${CMDLINE_TOOL_INCLUDE_DIRS}"
+-      COMPILE_FLAGS "-Wall -Wextra -pedantic -std=c++98 -Wno-long-long"
++      COMPILE_FLAGS "-Wall -Wextra -pedantic -std=c++17 -Wno-long-long"
+   )
+ 
+ endif()

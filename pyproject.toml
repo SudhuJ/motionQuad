@@ -1,0 +1,18 @@
+[project]
+name = "deform-quads"
+version = "0.1.0"
+description = "Deformation-aware singularities for character quad meshing: experiments, evaluation, viewer"
+requires-python = "==3.13.*"
+dependencies = [
+    "numpy==2.5.5",
+    "scipy==1.18.1",
+    "h5py==3.16.0",
+]
+
+[dependency-groups]
+# laptop only: the interactive viewer and report figures
+viewer = ["polyscope==2.6.1", "matplotlib==3.11.2"]
+
+[tool.uv]
+package = false
+default-groups = []

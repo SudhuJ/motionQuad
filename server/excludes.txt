@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+imgui.ini
+.polyscope.ini
+cagefit/out/
+aaq/out/
+aaq/pyproject.toml
+aaq/uv.lock
+cagefit/pyproject.toml
+cagefit/uv.lock
+cagefit/.python-version
+aaq/.python-version
+*.png
+*.log
