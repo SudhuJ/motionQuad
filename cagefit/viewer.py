@@ -1225,7 +1225,7 @@ class App:
     def gui_metrics(self):
         S = self.d.summary
         if not S:
-            hint("report/tables/summary.json not found; run report/make_tables.py.")
+            hint("viewer_data/metrics_summary.json not found; run build_viewer_bundle.py.")
             return
         if not hasattr(self, "m_target"):
             self.m_target, self.m_budget = 1, 0
